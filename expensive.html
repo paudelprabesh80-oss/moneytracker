@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense tracker site </title>
+    <link rel="stylesheet" href="expensive.css">
+</head>
+<body>
+<div class="tracker">
+    <h1>Money Tracker web App</h1>
+<div class="expensives">
+<p>Category:</p>
+<div class="custom" >
+    <label for="category-select"></label>
+    <select id="category-select">
+        <option value="Expense item:">Expense item:</option>
+        <option value="Rent">Rent</option>
+        <option value="College Fee">College Fee</option>
+        <option value="Food">Food</option>
+        <option value="Drink">Drink</option> 
+    </select>
+</div>
+ 
+<p2>Amount: </p2>
+
+<input type="number" id="amount">
+
+<p3>Date: </p3>
+
+<input type="date" id="date">
+
+<button id="submit"> Add</button>
+
+
+
+</div>
+
+
+<div class="list">
+<h2>Expenses List</h2>
+<div class="table">
+
+    <table>
+        <thead>
+        <tr>
+            <th>Category</th>
+            <th>Amount</th>
+            <th>Date</th>
+            <th>Delete</th>
+        </tr>
+    </thead>
+    <tbody id="expense-table-body">
+        
+    </tbody>
+        <tr>
+            <td>Total: </td>
+            <td id="total-amount"> </td>
+            <td> </td>
+            <td></td>
+
+        </tr>
+
+    </table>
+
+</div>
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+    <script src="expensive.js">
+
+    </script>
+</body>
+</html>
